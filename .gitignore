@@ -1,0 +1,7 @@
+# Служебные и временные файлы Word
+~$*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
